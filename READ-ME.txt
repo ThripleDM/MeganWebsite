@@ -1,0 +1,8 @@
+Megan Williams — current website
+
+This package includes the ready-to-host HTML, styles, JavaScript and all three current photographs.
+
+Upload the contents of this folder to a static website host.
+For a local preview, serve this folder with a local web server (for example: python3 -m http.server 8000), then open http://localhost:8000. Opening index.html directly may not work because this website uses JavaScript modules.
+
+The YouTube ethical case video needs an internet connection. External social links remain as shown in the current website.
